@@ -13,6 +13,8 @@
 
 ## What this is
 
+**A new way to think about and develop the next evolution of edge AI.**
+
 This is a base architecture we developed for our own research and are now offering
 to the community. It is a starting point, not a finished product. Take it, extend
 it, and grow your own path from it.
