@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use VCCS in your research, please cite it as below."
+title: "VCCS: A Physics-Bounded Cognitive Substrate (Edge-AI Component of Project-ATTAM)"
+abstract: >-
+  A cognitive architecture in which unbounded state spaces are explored using a
+  strictly bounded active region, while long-term memory emerges only through
+  repeated, physically feasible interaction. The reference implementation targets
+  commodity embedded hardware (STM32H723ZGT6).
+authors:
+  - family-names: Watson
+    given-names: Jane
+    affiliation: Independent
+    alias: Professor Jane Watson
+version: 1.0.0
+date-released: "2026-11-30"
+license: LicenseRef-PolyFormNoncommercial-1.0.0
+type: software
+keywords:
+  - cognitive architecture
+  - embedded systems
+  - sparse memory
+  - physics-bounded computation
+  - stm32
