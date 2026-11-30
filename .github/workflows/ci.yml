@@ -27,5 +27,7 @@ jobs:
           python-version: "3.x"
       - name: Install
         run: pip install pytest
+      - name: Install package
+        run: pip install -e python
       - name: Test
-        run: python -m pytest -q pyth
+        run: python -m pytest -q python
