@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "VCCS"
+version = "1.0.0"
+description = "VCCS: a physics-bounded cognitive substrate (Virtual Crystal Cognitive Substrate) reference model"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "PolyForm Noncommercial License 1.0.0" }
+authors = [{ name = "Professor Jane Watson" }]
+keywords = ["cognitive-architecture", "embedded", "sparse-memory", "vccs"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: Other/Proprietary License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["vccs"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
