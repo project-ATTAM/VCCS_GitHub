@@ -6,7 +6,7 @@
 ![cpp](https://img.shields.io/badge/c%2B%2B-17-blue.svg)
 ![version](https://img.shields.io/badge/version-1.0.0-brightgreen.svg)
 
-> **ATTAM** (All Things To All Machines) is a physics-first research project.
+> **Project ATTAM** is a physics-first research project.
 > **VCCS** (Virtual Crystal Cognitive Substrate) is its **edge-AI** component: a
 > cognitive substrate for embedded and edge machines. This repository is the
 > VCCS reference implementation, the first component of ATTAM, not Project-ATTAM itself.
